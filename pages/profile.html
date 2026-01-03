@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Health Profile | MealCraft</title>
+
+    <link rel="stylesheet" href="/css/navbar.css" />
+    <link rel="stylesheet" href="/css/footer.css" />
+    <link rel="stylesheet" href="/css/global.css" />
+    <link rel="stylesheet" href="/css/profile.css" />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="navbar-container">
+        <div class="navbar-left">
+          <a href="/" class="logo"> 🐱 <span>MealCraft</span> </a>
+
+          <nav class="nav-links">
+            <a href="/">Начална страница</a>
+            <a href="/pages/recipes.html">Рецепти</a>
+            <a href="/pages/about.html">За нас</a>
+            <a href="/pages/contact.html">Контакти</a>
+          </nav>
+        </div>
+
+        <!-- Avatar Dropdown -->
+        <div class="avatar-dropdown">
+          <button class="avatar-btn">
+            <div class="avatar">🐱</div>
+          </button>
+
+          <div class="dropdown-menu hidden">
+            <a href="/pages/profile.html">Моят профил</a>
+            <hr />
+            <a href="/pages/login.html">Вход</a>
+            <a href="/pages/register.html">Регистрация</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="main">
+      <div class="card">
+        <div class="card-header">
+          <h1>Твоят здравен профил</h1>
+          <p>
+            Попълнете профила си, за да получите персонализирани препоръки за
+            хранене съобразени с вашите здравословни цели и предпочитания
+          </p>
+        </div>
+
+        <form id="profileForm" class="form">
+          <!-- BASIC INFO -->
+          <section>
+            <h3>Основна информация</h3>
+
+            <div class="grid-2">
+              <div>
+                <label>Възраст</label>
+                <input type="number" required />
+              </div>
+
+              <div>
+                <label>Пол</label>
+                <select required>
+                  <option value="">Избери пол</option>
+                  <option value="male">Мъж</option>
+                  <option value="female">Жена</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid-2">
+              <div>
+                <label>Тегло (кг)</label>
+                <input type="number" step="0.1" required />
+              </div>
+
+              <div>
+                <label>Височина (cm)</label>
+                <input type="number" required />
+              </div>
+            </div>
+
+            <div>
+              <label>Ниво на физическа активност</label>
+              <select required>
+                <option value="">Изберете ниво на активност</option>
+                <option>Заседнал</option>
+                <option>Леко активен</option>
+                <option>Активен</option>
+                <option>Изключително активен</option>
+              </select>
+            </div>
+          </section>
+
+          <!-- DIETARY -->
+          <section>
+            <h3>Диетични предпочитания</h3>
+            <div class="grid-2">
+              <label><input type="checkbox" /> Без ограничения</label>
+              <label><input type="checkbox" /> Вегетарианец</label>
+              <label><input type="checkbox" /> Веган</label>
+              <label><input type="checkbox" /> Пескетарианец</label>
+              <label><input type="checkbox" /> Кетогенна</label>
+              <label><input type="checkbox" /> Палео</label>
+            </div>
+          </section>
+
+          <!-- GOALS -->
+          <section>
+            <h3>Здравни цели</h3>
+            <div class="grid-2">
+              <label><input type="checkbox" /> Отслабване</label>
+              <label><input type="checkbox" /> Качване на тегло</label>
+              <label><input type="checkbox" /> Поддържане на тегло</label>
+              <label><input type="checkbox" /> Изграждане на мускули</label>
+              <label><input type="checkbox" /> Подобряване на здравето</label>
+            </div>
+          </section>
+
+          <!-- ALLERGIES -->
+          <section>
+            <label>Алергии</label>
+            <textarea rows="2" placeholder="comma-separated"></textarea>
+          </section>
+
+          <!-- RESTRICTIONS -->
+          <section>
+            <label>Здравословни ограничения</label>
+            <textarea rows="2" placeholder="comma-separated"></textarea>
+          </section>
+
+          <!-- ACTIONS -->
+          <div class="actions">
+            <button type="button" class="btn-outline" id="cancelBtn">
+              Отказ
+            </button>
+            <button type="submit" class="btn-primary">Запази профил</button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>© 2025 MealCraft. All rights reserved.</p>
+    </footer>
+
+    <script src="/js/navbar.js"></script>
+    <script src="/js/profile.js"></script>
+  </body>
+</html>

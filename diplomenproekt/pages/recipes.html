@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Browse Recipes | MealCraft</title>
+
+    <link rel="stylesheet" href="/css/navbar.css" />
+    <link rel="stylesheet" href="/css/footer.css" />
+    <link rel="stylesheet" href="/css/global.css" />
+    <link rel="stylesheet" href="/css/recipes.css" />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="navbar-container">
+        <div class="navbar-left">
+          <a href="/" class="logo"> 🐱 <span>MealCraft</span> </a>
+
+          <nav class="nav-links">
+            <a href="/">Начална страница</a>
+            <a href="/pages/recipes.html" class="active">Рецепти</a>
+            <a href="/pages/about.html">За нас</a>
+            <a href="/pages/contact.html">Контакти</a>
+          </nav>
+        </div>
+
+        <!-- Avatar Dropdown -->
+        <div class="avatar-dropdown">
+          <button class="avatar-btn">
+            <div class="avatar">🐱</div>
+          </button>
+
+          <div class="dropdown-menu hidden">
+            <a href="/pages/profile.html">Моят профил</a>
+            <hr />
+            <a href="/pages/login.html">Вход</a>
+            <a href="/pages/register.html">Регистрация</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Header -->
+      <section class="page-header">
+        <div class="header-container">
+          <h1>Преглед на рецепти</h1>
+          <p>
+            Открийте вкусни рецепти, съобразени с вашите хранителни нужди и
+            предпочитания.
+          </p>
+
+          <div class="search-wrapper">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+              id="searchInput"
+              placeholder="Потърсете рецепти или продукти😋"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Content -->
+      <section class="content">
+        <div class="layout">
+          <!-- Filters -->
+          <aside class="filters">
+            <div class="card sticky">
+              <h3>Филтри</h3>
+
+              <div class="filter-group">
+                <label>Категория</label>
+                <select id="categoryFilter"></select>
+              </div>
+
+              <div class="filter-group">
+                <label
+                  >Макс калории: <span id="caloriesValue">1000</span></label
+                >
+                <input
+                  type="range"
+                  id="caloriesFilter"
+                  min="100"
+                  max="1000"
+                  step="50"
+                  value="1000"
+                />
+              </div>
+
+              <div class="filter-group">
+                <label
+                  >Време за приготвяне, макс
+                  <span id="timeValue">120</span> мин</label
+                >
+                <input
+                  type="range"
+                  id="timeFilter"
+                  min="5"
+                  max="120"
+                  step="5"
+                  value="120"
+                />
+              </div>
+
+              <div class="filter-group">
+                <label>Трудност</label>
+                <select id="difficultyFilter">
+                  <option value="all">Всички нива</option>
+                  <option value="easy">Лесно</option>
+                  <option value="medium">Средноо</option>
+                  <option value="hard">Трудно</option>
+                </select>
+              </div>
+
+              <div class="filter-group">
+                <label>Вашите продукти</label>
+                <textarea
+                  id="excludeFilter"
+                  rows="2"
+                  placeholder="яйца, пилешко, домати.."
+                ></textarea>
+                <small>с , между продуктите</small>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Recipes -->
+          <section class="recipes">
+            <p class="count" id="countText"></p>
+            <div id="recipesGrid" class="grid"></div>
+            <div id="emptyState" class="empty hidden">
+              <p>Не са намерени рецепри с вашите изисквания.</p>
+              <small>Опитайте се да смените филтрите.</small>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>© 2025 MealCraft. All rights reserved.</p>
+    </footer>
+
+    <script src="/js/navbar.js"></script>
+    <script src="/data/recipes-data.js"></script>
+    <script src="/js/recipes.js"></script>
+  </body>
+</html>

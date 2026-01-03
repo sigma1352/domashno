@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - NutriHelper</title>
+  <link rel="stylesheet" href="/css/login.css">
+</head>
+<body>
+  <div class="login-page">
+    <!-- Left: Welcome message -->
+    <div class="welcome-section">
+      <h1>Welcome Back!</h1>
+      <p>We’re happy to see you again. Log in to access your personalized meal plans, track your goals, and explore new recipes tailored just for you.</p>
+      <p class="tip">Tip: Make sure to use your registered username and password.</p>
+    </div>
+
+    <!-- Right: Login form -->
+    <div class="login-section">
+      <div class="login-card">
+        <h2>Login</h2>
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="Enter username" required>
+            <span class="error" id="usernameError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter password" required>
+            <span class="error" id="passwordError"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Login</button>
+        </form>
+        <p class="signup-text">
+          Don't have an account? <a href="/pages/register.html">Register here</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/login.js"></script>
+</body>
+</html>

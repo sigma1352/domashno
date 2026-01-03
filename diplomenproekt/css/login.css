@@ -1,0 +1,163 @@
+/* Reset & base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body, html {
+  height: 100%;
+  background: #fdf6fb;
+}
+
+/* Page container */
+.login-page {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  gap: 40px;
+}
+
+/* Left: Welcome section */
+.welcome-section {
+  flex: 1;
+  max-width: 450px;
+  text-align: left;
+  padding: 32px;
+}
+
+.welcome-section h1 {
+  font-size: 36px;
+  color: #a75fff;
+  margin-bottom: 16px;
+}
+
+.welcome-section p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.welcome-section .tip {
+  font-size: 14px;
+  color: #888;
+  font-style: italic;
+}
+
+/* Right: Login section */
+.login-section {
+  flex: 1;
+  max-width: 400px;
+}
+
+/* Card */
+.login-card {
+  background: white;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.login-card h2 {
+  font-size: 28px;
+  margin-bottom: 24px;
+  color: #333;
+}
+
+/* Form elements */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+label {
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #555;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  border-color: #a75fff;
+  outline: none;
+}
+
+/* Error text */
+.error {
+  color: #e74c3c;
+  font-size: 12px;
+  margin-top: 4px;
+  display: none;
+}
+
+/* Button */
+.btn {
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.btn-primary {
+  background: #a75fff;
+  color: white;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: #8b3ddb;
+}
+
+/* Signup link */
+.signup-text {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #555;
+}
+
+.signup-text a {
+  color: #a75fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.signup-text a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .login-page {
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+  }
+
+  .welcome-section {
+    max-width: 100%;
+  }
+
+  .login-section {
+    max-width: 100%;
+  }
+}

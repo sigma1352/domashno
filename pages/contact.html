@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact · MealCraft</title>
+
+    <link rel="stylesheet" href="/css/navbar.css" />
+    <link rel="stylesheet" href="/css/footer.css" />
+    <link rel="stylesheet" href="/css/global.css" />
+    <link rel="stylesheet" href="/css/contact.css" />
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="navbar-container">
+        <div class="navbar-left">
+          <a href="/" class="logo"> 🐱 <span>MealCraft</span> </a>
+
+          <nav class="nav-links">
+            <a href="/">Начална страница</a>
+            <a href="/pages/recipes.html">Рецепти</a>
+            <a href="/pages/about.html">За нас</a>
+            <a href="/pages/contact.html" class="active">Контакти</a>
+          </nav>
+        </div>
+
+        <!-- Avatar Dropdown -->
+        <div class="avatar-dropdown">
+          <button class="avatar-btn">
+            <div class="avatar">🐱</div>
+          </button>
+
+          <div class="dropdown-menu hidden">
+            <a href="/pages/profile.html">Моят профил</a>
+            <hr />
+            <a href="/pages/login.html">Вход</a>
+            <a href="/pages/register.html">Регистрация</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <h1>Свържете се с нас?</h1>
+        <p>
+          Имате въпроси или предложения? Ще се радваме да се свържете с нас.
+        </p>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact-section">
+        <div class="contact-grid">
+          <!-- Contact Form -->
+          <div class="card form-card">
+            <h2>Изпратете ни съобщение</h2>
+            <p class="subtitle">
+              Попълнете формата по-долу и ще се свържем с вас възможно
+              най-скоро.
+            </p>
+
+            <div id="success-message" class="hidden success">
+              <div class="success-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <h3>Съобщението е изпратено!</h3>
+              <p>
+                Благодарим ви, че се свързахте с нас. Ще ви отговорим в рамките
+                на 24 часа.
+              </p>
+            </div>
+
+            <form id="contact-form">
+              <div class="row">
+                <div class="field">
+                  <label>Първо име</label>
+                  <input type="text" placeholder="Петър" required />
+                </div>
+                <div class="field">
+                  <label>Фамилия</label>
+                  <input type="text" placeholder="Паркър" required />
+                </div>
+              </div>
+
+              <div class="field">
+                <label>Email</label>
+                <input
+                  type="email"
+                  placeholder="peterParker67@example.com"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label>Тема</label>
+                <input
+                  type="text"
+                  placeholder="Как можем да ви помогнем?"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label>Съобщение</label>
+                <textarea
+                  rows="6"
+                  placeholder="Споделете повече подробности относно вашето запитване…"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn-primary">
+                Изпрати съобщение
+              </button>
+            </form>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="info-cards">
+            <div class="card">
+              <i class="fa-solid fa-envelope icon"></i>
+              <h3>Email</h3>
+              <p class="bold">support@mealcraft.com</p>
+              <p class="muted">Ще отговорим в рамките на 24 часа</p>
+            </div>
+
+            <div class="card">
+              <i class="fa-solid fa-phone icon"></i>
+              <h3>Телефон за връзка:</h3>
+              <p class="bold">089 674 1367</p>
+              <p class="muted">Понеделник – Петък, 9:00 – 18:00</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="faq">
+        <h2>Често задавани въпроси.</h2>
+
+        <div class="faq-card">
+          <h4>Как да си създам личен план за хранене?</h4>
+          <p>
+            Попълнете здравния си профил и ние ще ви препоръчаме ястия,
+            съобразени с вашите нужди.
+          </p>
+        </div>
+
+        <div class="faq-card">
+          <h4>
+            Мога ли да филтрирам рецепти според моите диетични изисквания?
+          </h4>
+          <p>
+            Да! Вегетариански, вегански, безглутенови, нисковъглехидратни и
+            други.
+          </p>
+        </div>
+
+        <div class="faq-card">
+          <h4>Подходящ ли е MealCraft за спортисти?</h4>
+          <p>Да! Предлагаме високопротеинови и възстановителни ястия.</p>
+        </div>
+
+        <div class="faq-card">
+          <h4>Колко често се актуализират рецептите?</h4>
+          <p>
+            Нови рецепти се добавят редовно въз основа на проучвания и обратна
+            връзка.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2025 MealCraft. All rights reserved.</p>
+    </footer>
+
+    <script src="/js/navbar.js"></script>
+    <script src="/js/contact.js"></script>
+  </body>
+</html>
